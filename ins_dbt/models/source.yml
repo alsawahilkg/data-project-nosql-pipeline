@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+    - name: snowflake
+      database: SNOWFLAKE_LEARNING_DB
+      schema: raw
+      tables:
+        - name: CLAIMS
